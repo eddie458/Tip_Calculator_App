@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <!-- Theme.Material3.DayNight.NoActionBar-->
+    <style name="Base.Theme.Tippy" parent="Theme.Material3.DayNight">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryVariant">@color/darker_blue</item>
+
+        <!-- This sets the background of the Top App Bar -->
+        <item name="colorSurface">@color/darker_blue</item>
+        <!-- This sets the color of the title and menu icons in the App Bar -->
+        <item name="colorOnSurface">@color/white</item>
+
+        <!-- Optional: If you also want to change the system status bar (very top of screen) -->
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:navigationBarColor">@color/darker_blue</item>
+
+        <item name="android:colorBackground">@color/background_blue</item>
+
+
+    </style>
+
+    <style name="Theme.Tippy" parent="Base.Theme.Tippy" />
+</resources>
